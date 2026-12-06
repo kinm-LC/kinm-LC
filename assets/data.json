@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T20:40:44.000Z",
+  "checkedAt": "2026-12-06T07:47:49.678Z",
   "profile": {
     "login": "kinm-LC",
     "publicRepos": 1,
@@ -11,52 +11,6 @@
   "calendar": {
     "totalContributions": 4,
     "weeks": [
-      {
-        "contributionDays": [
-          {
-            "date": "2025-11-30",
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "weekday": 0
-          },
-          {
-            "date": "2025-12-01",
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "weekday": 1
-          },
-          {
-            "date": "2025-12-02",
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "weekday": 2
-          },
-          {
-            "date": "2025-12-03",
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "weekday": 3
-          },
-          {
-            "date": "2025-12-04",
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "weekday": 4
-          },
-          {
-            "date": "2025-12-05",
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "weekday": 5
-          },
-          {
-            "date": "2025-12-06",
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "weekday": 6
-          }
-        ]
-      },
       {
         "contributionDays": [
           {
@@ -2446,6 +2400,16 @@
             "contributionCount": 0,
             "contributionLevel": "NONE",
             "weekday": 6
+          }
+        ]
+      },
+      {
+        "contributionDays": [
+          {
+            "date": "2026-12-06",
+            "contributionCount": 0,
+            "contributionLevel": "NONE",
+            "weekday": 0
           }
         ]
       }
