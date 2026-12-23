@@ -15,6 +15,6 @@ Ainda não há projetos públicos próprios para exibir.
 
 ![Tecnologias detectadas](assets/technologies.svg)
 
-Dados consultados em **2026-12-22T23:17:47.594Z**. Repositórios e seguidores: API pública. Estrelas: soma dos repositórios próprios, sem forks. Projetos: até três repositórios próprios não arquivados, excluindo este perfil, por estrelas e último push.
+Dados consultados em **2026-12-23T06:14:34.071Z**. Repositórios e seguidores: API pública. Estrelas: soma dos repositórios próprios, sem forks. Projetos: até três repositórios próprios não arquivados, excluindo este perfil, por estrelas e último push.
 
 Calendário: Contribuições retornadas pelo GitHub • últimos 12 meses. O cometa é uma animação decorativa; não altera os dados. Animações SVG dependem do visualizador; os painéis permanecem legíveis sem movimento.
